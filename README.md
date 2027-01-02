@@ -24,3 +24,11 @@ Curated markdown notes and reading lists
 - Python packaging
 
 *Logged on 2026-12-30 (round 3).*
+
+## Topics I enjoy
+
+- Python and automation
+- Backend APIs
+- Clean and readable code
+
+*Logged on 2027-01-02 (round 6).*
